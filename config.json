@@ -1,0 +1,24 @@
+{
+  "pool": "0x88e6A0c2dDD26FEEb64F039a2c41296FcB3f5640",
+  "chain": "Ethereum",
+  "train": ["2024-01-01", "2024-03-01"],
+  "validation": ["2024-03-01", "2024-04-01"],
+  "test": ["2024-04-01", "2024-07-01"],
+  "grid": {
+    "fixed_ticks": [60, 120, 240, 480],
+    "volatility_multipliers": [0.5, 1.0, 2.0],
+    "cost_multipliers": [1.0, 2.0, 4.0]
+  },
+  "selection_score": "validation return_pct - 0.5 * validation max_drawdown_pct",
+  "decision_interval_hours": 1,
+  "execution_delay_hours": 1,
+  "volatility_half_life_hours": 24,
+  "forecast_lookback_hours": 24,
+  "forecast_horizon_hours": 24,
+  "protocol_fee_assumption": 0,
+  "gas_scenario_quote_per_mint_or_close": 5.0,
+  "slippage_scenario": 0.0001,
+  "capital_quote": 10000.0,
+  "fee_model": "small-LP reserve-delta replay of all swaps",
+  "frozen_before_test": true
+}

@@ -1,0 +1,15 @@
+The swap data in this directory are adapted from FairOnChain / DeepMining Lab
+Open Prices, Ethereum Uniswap V3 ETH/USDC dataset.
+
+Source: https://fair.deepmining.ch/ethereum
+Extraction and schema: https://github.com/DeepMining-Lab/Open_Price_Infra
+Citation requested by the publisher: Tovanich et al., FairOnChain, BCCA 2025.
+https://doi.org/10.1109/BCCA66705.2025.11229695
+
+The source and this adapted dataset are licensed under Creative Commons
+Attribution-ShareAlike 4.0 International (CC BY-SA 4.0):
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Changes: selection of 2024-01-01 through 2024-06-30 UTC, retention of the six
+columns required for replay, floating-point normalization of prices and
+gzip compression. See manifest.json for provenance and exact checksums.

@@ -1,0 +1,24 @@
+{
+  "rows": 1171000,
+  "monthly_rows": {
+    "2024-01": 187372,
+    "2024-02": 155925,
+    "2024-03": 206313,
+    "2024-04": 211395,
+    "2024-05": 222668,
+    "2024-06": 187327
+  },
+  "observed_hours": 4368,
+  "expected_hours": 4368,
+  "empty_hours": 0,
+  "min_swaps_per_observed_hour": 76,
+  "max_swaps_per_hour": 1822,
+  "event_order_errors": 0,
+  "price_min_usdc_per_weth": 2154.8279813254417,
+  "price_max_usdc_per_weth": 4110.782853948806,
+  "max_relative_price_error_vs_sqrt_price_x96": 4.440892098500626e-16,
+  "zero_amount_swaps": 27,
+  "swap_direction_price_mismatches": 0,
+  "checks": "All source rows retained after documented duplicate removal; price independently inverted from exact sqrtPriceX96 before dropping unused columns; complete source event order checked; no sampled swaps or interpolated prices.",
+  "limitations": "Completeness of the upstream Ethereum extraction was not independently established. Event order checks and dense time coverage do not prove source completeness."
+}

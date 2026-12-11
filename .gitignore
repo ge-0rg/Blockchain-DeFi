@@ -1,0 +1,10 @@
+.work/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+report/*.aux
+report/*.log
+report/*.out
+report/*.synctex.gz
+.DS_Store
